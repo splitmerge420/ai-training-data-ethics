@@ -1,0 +1,1 @@
+# AI Training Data Ethics\n\nAI Training Data Ethics - Evidence-based systemic critique.\n\nKeywords: ai, training, data, ethics\n\nView full investigation: https://ai-labor-truth.manus.space
